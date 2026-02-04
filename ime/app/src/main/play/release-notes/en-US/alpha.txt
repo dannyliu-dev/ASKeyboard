@@ -1,0 +1,10 @@
+Gesture-typing: improved accuracy, memory usage & performance.
+Support Android 15 16KB memory pages.
+Updated emojis for Android 15+.
+Fixed emoji keyboard crash.
+Better edge-to-edge support.
+Bug fixes & stability improvements.
+YABTU.
+Updated translations.
+
+More: https://github.com/AnySoftKeyboard/AnySoftKeyboard/milestone/95
